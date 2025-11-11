@@ -1,0 +1,7 @@
+850,20000,50000,Employed,Accepted,All eligibility criteria are satisfied. Loan approved successfully!
+650,20000,50000,Employed,Accepted,All eligibility criteria are satisfied. Loan approved successfully!
+649,20000,50000,Employed,Rejected,Credit score is too low (below 650).
+850,20000,8000000,Employed,Rejected,Requested loan amount is too high compared to income.
+900,80000,70000,Employed,Accepted,All eligibility criteria are satisfied. Loan approved successfully!
+650,50000,5000000,Employed,Rejected,Requested loan amount is too high compared to income.
+850,20000,50000,Employed,Accepted,All eligibility criteria are satisfied. Loan approved successfully!

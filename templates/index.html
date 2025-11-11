@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loan Eligibility Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>Loan Approval Prediction</h2>
+    <form action="/predict" method="POST">
+      <label>Credit Score:</label>
+      <input type="number" name="credit_score" required><br>
+
+      <label>Income:</label>
+      <input type="number" name="income" required><br>
+
+      <label>Loan Amount:</label>
+      <input type="number" name="loan_amount" required><br>
+
+      <label>Employment Status:</label>
+      <select name="employment_status">
+        <option>Employed</option>
+        <option>Self-Employed</option>
+        <option>Unemployed</option>
+      </select><br>
+
+      <label>Marital Status:</label>
+      <select name="marital_status">
+        <option>Married</option>
+        <option>Single</option>
+        <option>Divorced</option>
+      </select><br>
+
+      <button type="submit">Check Eligibility</button>
+    </form>
+  </div>
+</body>
+</html>

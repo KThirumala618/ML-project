@@ -1,0 +1,2 @@
+Credit_Score,Income,Loan_Amount,Employment_Status,Result,Reasons
+650,20000,800000,Employed,Rejected,Requested loan amount is too high compared to income.
